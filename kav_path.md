@@ -1,15 +1,17 @@
 Модуль работы с путями.
 
 # Класс KavPath
-## Метод is_network_directory
+## Метод is_network_directory (static)
 
-Описание: Определение, является ли путь сетевой папкой
+Описание: 
+
+Определение, является ли путь сетевой папкой
 
 Параметры: 
-* @param directory_path: Путь к каталогу
+* :param directory_path: Путь к каталогу
 
 Результат:
-* @rtype: bool
+* :return: bool
 
 ## Метод list_files
 
