@@ -18,8 +18,8 @@
 
 Описание: 
 Определение полного имени файла протоколирования для Windows и Linux.
-Для Windows - в Appdata\Roaming\<app_name>
-Для Linux - если есть каталог в ~/.config/<app_name>, то в нем. Если нет, то в /var/log/<app_name>
+* Для Windows - в Appdata\Roaming\<app_name>
+* Для Linux - если есть каталог в ~/.config/<app_name>, то в нем. Если нет, то в /var/log/<app_name>
 
 Параметры: 
 * :param app_name: Имя приложения
